@@ -5,7 +5,7 @@ import { ButtonLink, Container, Eyebrow } from "./ui";
 
 const highlightIcons = [Layers, CalendarDays, Clapperboard];
 
-/** S01 · Hero — instructor portrait in the field + on-set crew shot, framed as film frames (poster motif). */
+/** S01 · Hero — copy + the course poster framed as a film strip. */
 export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title" className="relative isolate overflow-hidden bg-secondary-strong text-white">
@@ -13,7 +13,7 @@ export function Hero() {
       <div aria-hidden className="absolute -bottom-48 -left-32 -z-10 size-[420px] rounded-full bg-secondary/80 blur-[120px]" />
 
       <Container className="pb-16 pt-[calc(var(--top-h)+2.5rem)] lg:pb-24 lg:pt-[calc(var(--top-h)+4rem)]">
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-14">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.1fr)] lg:gap-12">
           {/* Copy */}
           <div>
             <Eyebrow tone="dark">{hero.eyebrow}</Eyebrow>
@@ -55,28 +55,19 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Key visual */}
-          <figure className="relative mx-auto w-full max-w-[560px] lg:max-w-none">
+          {/* Key visual — the course poster (requested by the client 2026-12-04) */}
+          <figure className="relative mx-auto w-full max-w-[640px] lg:max-w-none">
             <div className="film-strip rounded-t-card" aria-hidden />
             <Image
-              src="/images/giang-vien/nguyen-duc-de-hien-truong.jpg"
-              alt="Chân dung nhà báo, đạo diễn, biên kịch Nguyễn Đức Đệ tại hiện trường quay phim vùng núi"
-              width={1400}
-              height={1008}
+              src="/images/course/poster-phim-tai-lieu.jpg"
+              alt="Poster Khóa đào tạo Sản xuất Phim tài liệu của VTV Nam Bộ và VTV College, với chân dung đạo diễn Nguyễn Đức Đệ bên cuộn phim"
+              width={1600}
+              height={900}
               priority
-              sizes="(min-width: 1024px) 540px, (min-width: 640px) 560px, 100vw"
-              className="block aspect-[4/3] h-auto w-full object-cover object-[75%_40%]"
+              sizes="(min-width: 1024px) 600px, (min-width: 640px) 640px, 100vw"
+              className="block aspect-video h-auto w-full object-cover"
             />
             <div className="film-strip rounded-b-card" aria-hidden />
-            <Image
-              src="/images/thuc-hanh/doan-phim-hien-truong.jpg"
-              alt="Ê-kíp quay phim tài liệu với máy quay và micro boom tại hiện trường"
-              width={1004}
-              height={565}
-              sizes="(min-width: 1024px) 240px, 45vw"
-              className="absolute -bottom-6 -left-3 aspect-video w-[46%] rounded-card object-cover shadow-[0_20px_40px_-12px_rgb(0_0_0/0.7)] ring-4 ring-secondary-strong sm:-left-8"
-            />
-            <figcaption className="sr-only">Đạo diễn Nguyễn Đức Đệ và hình ảnh tác nghiệp tại hiện trường</figcaption>
           </figure>
         </div>
       </Container>

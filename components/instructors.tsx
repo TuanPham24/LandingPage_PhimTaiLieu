@@ -1,7 +1,9 @@
 import Image from "next/image";
 import { Award, Quote } from "lucide-react";
 import { instructor } from "@/lib/content";
-import { Container, Eyebrow } from "./ui";
+import { Container, Eyebrow, cn } from "./ui";
+
+const tilts = ["-rotate-2", "rotate-2 translate-y-3", "-rotate-1"];
 
 /** S04 · Instructor — portrait, quote, awards and field-work photos. */
 export function Instructors() {
@@ -72,16 +74,17 @@ export function Instructors() {
               </ul>
             </div>
 
-            <ul data-reveal className="mt-10 grid grid-cols-3 gap-3" aria-label="Hình ảnh tác nghiệp">
-              {instructor.photos.map((ph) => (
-                <li key={ph.src}>
+            {/* Tilted white-framed prints, as laid out in the instructor profile */}
+            <ul data-reveal className="mt-10 grid grid-cols-3 gap-3 px-1 sm:gap-5" aria-label="Hình ảnh tác nghiệp">
+              {instructor.photos.map((ph, i) => (
+                <li key={ph.src} className={cn("bg-white p-1.5 shadow-[0_14px_30px_-12px_rgb(0_0_0/0.45)] ring-1 ring-line sm:p-2", tilts[i])}>
                   <Image
                     src={ph.src}
                     alt={ph.alt}
                     width={ph.w}
                     height={ph.h}
                     sizes="(min-width: 1024px) 220px, 33vw"
-                    className="aspect-[4/3] h-auto w-full rounded-xl object-cover"
+                    className="aspect-[4/5] h-auto w-full object-cover"
                   />
                 </li>
               ))}

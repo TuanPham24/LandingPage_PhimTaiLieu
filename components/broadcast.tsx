@@ -5,7 +5,7 @@ import { ButtonLink, Container, Eyebrow } from "./ui";
 
 /** S08 · Chuyên sâu privilege — the chance to air on VTV Nam Bộ. */
 export function Broadcast() {
-  const [main, side] = broadcast.photos;
+  const main = broadcast.photo;
   return (
     <section id="phat-song" aria-labelledby="broadcast-title" className="relative isolate overflow-hidden bg-secondary-strong py-20 text-white lg:py-28">
       <div aria-hidden className="absolute -right-40 top-0 -z-10 size-[560px] rounded-full bg-primary/20 blur-[140px]" />
@@ -38,23 +38,17 @@ export function Broadcast() {
             </ButtonLink>
           </div>
 
-          <figure data-reveal className="relative pb-10 sm:pb-14">
+          <figure data-reveal className="relative">
+            <div className="film-strip rounded-t-card" aria-hidden />
             <Image
               src={main.src}
               alt={main.alt}
               width={main.w}
               height={main.h}
               sizes="(min-width: 1024px) 560px, 100vw"
-              className="aspect-video h-auto w-full rounded-panel object-cover ring-1 ring-white/10"
+              className="block aspect-video h-auto w-full object-cover"
             />
-            <Image
-              src={side.src}
-              alt={side.alt}
-              width={side.w}
-              height={side.h}
-              sizes="(min-width: 1024px) 240px, 45vw"
-              className="absolute bottom-0 right-3 aspect-[4/3] w-[42%] rounded-card object-cover object-[75%_40%] shadow-[0_20px_40px_-12px_rgb(0_0_0/0.7)] ring-4 ring-secondary-strong sm:-right-4"
-            />
+            <div className="film-strip rounded-b-card" aria-hidden />
           </figure>
         </div>
       </Container>

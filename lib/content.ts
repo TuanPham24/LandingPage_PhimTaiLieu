@@ -146,11 +146,11 @@ export const instructor = {
     "Bằng khen của Thủ tướng Chính phủ năm 2021; Bằng khen của Ban Tuyên giáo và Dân vận Trung ương: Người làm báo tiêu biểu năm 2025.",
     "5 năm liền là Chiến sĩ thi đua cơ sở, 2 danh hiệu Chiến sĩ thi đua Đài Truyền hình Việt Nam và 3 bằng khen của Tổng Giám đốc Đài (2021–2025).",
   ],
-  /** Field work photos from the instructor profile (page 3). */
+  /** The three field-work frames from the instructor profile (page 3), cropped as in the profile. */
   photos: [
-    { src: "/images/thuc-hanh/tac-nghiep-nhan-vat.jpg", w: 438, h: 293, alt: "Đạo diễn Nguyễn Đức Đệ đẩy xe lăn cho nhân vật trên con đường đất giữa rừng cây" },
-    { src: "/images/thuc-hanh/tac-nghiep-dong-ruong.jpg", w: 657, h: 370, alt: "Đạo diễn Nguyễn Đức Đệ trò chuyện cùng người dân trên cánh đồng" },
-    { src: "/images/thuc-hanh/giao-luu-bao-chi.jpg", w: 720, h: 480, alt: "Đạo diễn Nguyễn Đức Đệ chia sẻ tại chương trình giao lưu kỷ niệm 100 năm Báo chí Cách mạng Việt Nam" },
+    { src: "/images/thuc-hanh/tac-nghiep-xe-lan.jpg", w: 234, h: 293, alt: "Đạo diễn Nguyễn Đức Đệ đẩy xe lăn cho nhân vật trên con đường đất giữa rừng cây" },
+    { src: "/images/thuc-hanh/tac-nghiep-hien-truong.jpg", w: 240, h: 300, alt: "Đạo diễn Nguyễn Đức Đệ đeo máy ảnh, trò chuyện cùng nhân vật trên cánh đồng" },
+    { src: "/images/thuc-hanh/giao-luu-bao-chi-100-nam.jpg", w: 280, h: 350, alt: "Đạo diễn Nguyễn Đức Đệ cầm micro chia sẻ tại chương trình kỷ niệm 100 năm Báo chí Cách mạng Việt Nam" },
   ],
 } as const;
 
@@ -255,10 +255,7 @@ export const broadcast = {
   title: "Cơ hội đưa tác phẩm của bạn lên sóng VTV Nam Bộ",
   body: "Các tác phẩm xuất sắc đạt tiêu chuẩn chất lượng sẽ được lựa chọn để phát sóng chính thức trên kênh VTV Nam Bộ. Đây là cơ hội đưa câu chuyện của bạn đến với khán giả truyền hình.",
   closing: "Khóa Chuyên sâu kết thúc bằng buổi trình chiếu tác phẩm và nhận Chứng chỉ tốt nghiệp.",
-  photos: [
-    { src: "/images/thuc-hanh/doan-phim-hien-truong.jpg", w: 1004, h: 565, alt: "Đạo diễn Nguyễn Đức Đệ chỉ đạo ê-kíp quay phim với máy quay và micro boom tại hiện trường" },
-    { src: "/images/giang-vien/nguyen-duc-de-hien-truong.jpg", w: 1400, h: 1008, alt: "Đạo diễn Nguyễn Đức Đệ tại hiện trường quay phim vùng núi" },
-  ],
+  photo: { src: "/images/thuc-hanh/doan-phim-hien-truong.jpg", w: 1004, h: 565, alt: "Đạo diễn Nguyễn Đức Đệ chỉ đạo ê-kíp quay phim với máy quay và micro boom tại hiện trường" },
 } as const;
 
 /* S09 · FAQ ------------------------------------------------------------ */

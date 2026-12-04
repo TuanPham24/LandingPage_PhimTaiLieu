@@ -59,7 +59,7 @@ export function Program({ data, dark = false }: { data: ProgramData; dark?: bool
           ))}
         </ol>
 
-        <div data-reveal className="mt-10">
+        <div data-reveal className="mt-10 flex justify-center">
           <ButtonLink href={REGISTER_ANCHOR} variant={dark ? "white" : "primary"} arrow>
             {data.cta}
           </ButtonLink>
